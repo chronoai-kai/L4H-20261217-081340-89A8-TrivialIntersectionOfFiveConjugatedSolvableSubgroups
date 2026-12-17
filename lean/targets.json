@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-081340-89A8-TrivialIntersectionOfFiveConjugatedSolvableSubgroups",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e7b3d22efaf0152ac9602de4566a7b1d6e6dac28055619c3373ac3c13ac9f951",
+      "source": {
+        "revision": "86d210687848676ec4aca9a9f565ef13a562e41a",
+        "path": "README.md",
+        "sha256": "9310fea2c41ae3b5aaa7e1d69fe8c5877bdb716c9cf6f1cdbbb226cfdde4689a",
+        "authors": [
+          "M. Anagnostopoulou-Merkouri",
+          "T. C. Burness"
+        ],
+        "locator": "Kourovka Notebook Problem 21.4, canonical problem record, line 1, statement.text, version 1",
+        "prior_credit": "M. Anagnostopoulou-Merkouri and T. C. Burness posed the question and formulated it as a bound on the regularity number for solvable subgroups. They proved a stronger bound for almost simple groups with sporadic socle."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite group with trivial solvable radical. For any five solvable subgroups $H_1,\\ldots,H_5$ of $G$, do there exist $x_1,\\ldots,x_5\\in G$ such that $\\bigcap_{i=1}^5 x_i^{-1}H_i x_i=\\{1\\}$?",
+          "title": "Five solvable subgroups in a finite group with trivial solvable radical",
+          "value": "A positive answer would give one bound for five independently prescribed subgroups, extending the case in which all five subgroups coincide."
+        },
+        "zh": {
+          "statement": "设 $G$ 是可解根平凡的有限群。对任意五个可解子群 $H_1,\\ldots,H_5$，是否存在 $x_1,\\ldots,x_5\\in G$，使 $\\bigcap_{i=1}^5 x_i^{-1}H_i x_i=\\{1\\}$？",
+          "title": "可解根平凡的有限群中，五个可解子群的共轭能否交于单位元？",
+          "value": "若答案肯定，就可以事先指定五个可解子群，再分别选取共轭元使公共交平凡，五个子群可以各不相同。"
+        }
+      }
+    }
+  }
 }
