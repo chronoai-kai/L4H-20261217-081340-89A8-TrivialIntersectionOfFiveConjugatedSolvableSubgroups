@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "单元素群符合有限性，全部共轭元只能取单位元。",
+      "clause": "group",
+      "conclusion": "群是后续子群及共轭元共同的环境。",
+      "definitions": "有限类型只限制元素个数，不要求指定枚举。",
+      "dependencies": "有限性类型类与群结构不依赖具体的表示。",
+      "hypotheses": "题中只有有限性和群结构在这一层出现。",
+      "nonvacuity": "五次交错群给出非平凡的有限群实例。",
+      "quantifiers": "外层量词遍历所有带群结构的有限类型。",
+      "scope_and_credit": "本条允许所有有限群，散在情形只是其中一类。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "非平凡可解群取全群为正规子群即违反条件。",
+      "clause": "radical",
+      "conclusion": "每个可解正规子群都平凡，当且仅当可解根平凡。",
+      "definitions": "有限群的可解根是最大的可解正规子群。",
+      "dependencies": "正规性来自子群谓词，可解性使用群的导出列。",
+      "hypotheses": "两个前提必须同时满足，普通可解子群可以非平凡。",
+      "nonvacuity": "非交换有限单群不可解，其可解正规子群只有平凡群。",
+      "quantifiers": "遍历环境群的所有子群，逐个检查正规性和可解性。",
+      "scope_and_credit": "这还蕴含每个可解子群的正规核平凡，符合正则性数的条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "允许五项全相同，也允许某一项是平凡子群。",
+      "clause": "subgroups",
+      "conclusion": "这些假设限定随后要求共轭交平凡的全部输入。",
+      "definitions": "函数的值是子群，逐项要求其自身群结构可解。",
+      "dependencies": "有限指标类型保证五个位置，函数无单射条件。",
+      "hypotheses": "五项均须可解，未要求它们极大或彼此不同。",
+      "nonvacuity": "五次交错群中由三轮换生成的循环群可作每一项。",
+      "quantifiers": "函数定义域恰有五个位置，先任取整组再选共轭元。",
+      "scope_and_credit": "任意混合五元组比同一子群的五个副本有更广的范围。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若某个子群平凡，五个共轭元全选单位元即可。",
+      "clause": "choices",
+      "conclusion": "必须一次选好五项，使它们适用于每个待测元素。",
+      "definitions": "一个五元函数为每个位置指定群内一个元素。",
+      "dependencies": "共轭的运算只用群内的乘法与求逆运算。",
+      "hypotheses": "没有要求共轭元互异或五项使用同一元。",
+      "nonvacuity": "群总含单位元，所以这些选择函数确实存在。",
+      "quantifiers": "存在量词在五个子群之后且在任意公共元素之前。",
+      "scope_and_credit": "原题允许每项分别选择，不要求构造统一算法。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "平凡群的公共交正好等于它的平凡子群。",
+      "clause": "intersection",
+      "conclusion": "公共元素只能是单位元，反向包含由子群含单位元保证。",
+      "definitions": "用共轭自同构的原像描述各个共轭子群。",
+      "dependencies": "用子群原像与下确界的成员判据验证了等价式。",
+      "hypotheses": "判定公共元素须使每个正向共轭都落入原子群。",
+      "nonvacuity": "两个不同的三阶循环子群已有平凡交，可再加入三项。",
+      "quantifiers": "外层遍历任意群元素，内层同时检查所有位置。",
+      "scope_and_credit": "该式要求交平凡，未把题意加强成两两交均平凡。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "265f5cb6058a6dd3a756425a1525cdf4df0b96488323f61e16f5df046dea2e5c",
+  "repository": "lean4human/L4H-20261217-081340-89A8-TrivialIntersectionOfFiveConjugatedSolvableSubgroups",
+  "reviewer_operation": "site-review-50W7XdJ5HQ9uwUNdp5dmx76UZKsHxC-1JHA6lXfFy0Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "唯一题句的五部分逐一对应有限群、可解根平凡、五个任给的可解子群、分别选择的共轭元以及公共交平凡。使用可解正规子群都平凡来刻画可解根条件，允许重复子群，逐元素检验无需另设非平凡性或极大性。",
+  "source_digest": "9310fea2c41ae3b5aaa7e1d69fe8c5877bdb716c9cf6f1cdbbb226cfdde4689a",
+  "target_id": "proposition"
+}
