@@ -16,3 +16,28 @@ lake env sh -c 'LEAN_PATH="$1:$LEAN_PATH" lean --trust=0 -DwarningAsError=true "
 ~~~
 
 The two printed declarations depend on `propext`, `Classical.choice`, and `Quot.sound`.
+
+## Sharing a conjugation coordinate
+
+Fix the first conjugator to be the identity. Assign representatives of
+nontrivial cyclic subgroups of the first subgroup to the remaining
+coordinates. A single coordinate can exclude several representatives.
+For each of them count the conjugators that would leave it inside the
+subgroup at that coordinate. When the sum of these counts is less than
+the group order, some conjugator excludes the entire batch. If each
+nonidentity element of the first subgroup has one of the excluded
+representatives among its powers, the common intersection is trivial.
+
+For example, take the dihedral subgroup of order ten in $A_5$ generated
+by $(0\,1\,2\,3\,4)$ and $(1\,4)(2\,3)$. Use point stabilizers at zero
+for the next two coordinates. Each of the five involutions fixes one
+point, so it has twelve bad conjugators. The five-cycle fixes none. One
+coordinate can exclude four involutions together with the five-cycle
+because their total is 48. The last involution uses the other
+coordinate with count 12. Both totals are strictly below 60. The
+assumptions of the criterion still need to be verified for arbitrary
+tuples. [Earlier cyclic-subgroup criterion](https://github.com/lean4human/L4H-20261217-081340-89A8-TrivialIntersectionOfFiveConjugatedSolvableSubgroups/issues/3#issuecomment-7895997745)
+
+Compile the frozen Target.lean before checking CoordinateCover.lean.
+Both declarations passed Lean 4.35.0 at trust level zero with warnings
+treated as errors. The original additions are shared under CC BY 4.0.
